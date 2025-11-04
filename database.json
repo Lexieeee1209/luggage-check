@@ -14,7 +14,7 @@
 
     {"flight": {"iata": "MU5121", "date": "2025-11-04", "departure": "上海浦东", "arrival": "广州白云", "scheduled": "09:00", "arrival_scheduled": "11:25"}, "status": "到达", "baggage": "已到达","baggage_claim": "4号转盘"},
     {"flight": {"iata": "FM5232", "date": "2025-11-04", "departure": "广州白云", "arrival": "上海虹桥", "scheduled": "10:20", "arrival_scheduled": "12:45"}, "status": "到达", "baggage": "已到达", "baggage_claim": "6号转盘"},
-    {"flight": {"iata": "MU5343", "date": "2025-11-04", "departure": "上海浦东", "arrival": "昆明长水", "scheduled": "13:30", "arrival_scheduled": "16:10"}, "status": "计划中", "baggage": "运输途中", "baggage_claim": "7号转盘"},
+    {"flight": {"iata": "MU5343", "date": "2025-11-04", "departure": "上海浦东", "arrival": "昆明长水", "scheduled": "13:30", "arrival_scheduled": "16:10"}, "status": "途中", "baggage": "运输途中", "baggage_claim": "7号转盘"},
     {"flight": {"iata": "FM5454", "date": "2025-11-04", "departure": "西安咸阳", "arrival": "上海浦东", "scheduled": "15:20", "arrival_scheduled": "17:40"}, "status": "计划中", "baggage": "等待装载", "baggage_claim": "5号转盘"},
     {"flight": {"iata": "MU5565", "date": "2025-11-04", "departure": "上海虹桥", "arrival": "重庆江北", "scheduled": "18:00", "arrival_scheduled": "20:25"}, "status": "计划中", "baggage": "等待装载", "baggage_claim": "1号转盘"},
 
